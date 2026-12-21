@@ -33,7 +33,7 @@ Instagram: a pipeline that renders each puzzle as a vertical reel. It records th
 Directories: listed on Dle Hunt and Indie Hackers, with other daily-game directories in review.
 Community: feedback threads on Reddit, local pickleball groups, and my own club.
 
-Results so far: [players, daily plays, returning players — add your numbers from Supabase and Vercel Analytics]
+Results so far: 400+ players
 
 Built with
 Frontend: plain HTML, CSS and JavaScript with no framework or build step. three.js (r128) for the 3D court, ball flight and raycast aiming.
