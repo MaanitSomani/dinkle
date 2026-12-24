@@ -2,7 +2,7 @@ Dinkle
 
 A daily pickleball strategy puzzle. One point a day: a 3D rally plays out and freezes when the ball reaches you. You pick your shot, drag to aim it, and get scored out of 100. Then it shows you where the best shot should have gone and why.
 
-Play it: https://dinkle-theta.vercel.app
+Play it: https://playdinkle.app
 
 Dinkle
 
